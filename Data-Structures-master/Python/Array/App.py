@@ -1,3 +1,0 @@
-import Array
-
-a = Array()
