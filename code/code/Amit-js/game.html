@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // document.write(Math.round(Math.random() * (50 - 1) + 1));
+        function rand(min, max) {
+            return Math.round(Math.random() * ( max - min) + min);
+        }
+
+        const computer_number = rand(1, 10);
+
+        let username;
+        let attempt = 0;
+
+        do {
+            username = parseInt(prompt("enter your guess"));
+            if (username > computer_number) {
+                alert("your number is greater");
+            } else if (username < computer_number) {
+                alert("your number is smaller");
+            } else {
+                alert("congrats, you guess is correct number");
+            }
+            attempt++;
+        } while (username != computer_number);
+        document.write("you won in" + attempt + "attempt")
+    </script>
+</body>
+</html>

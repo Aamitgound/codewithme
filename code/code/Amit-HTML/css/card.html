@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: #aaa;
+        }
+        .card {
+            background-color: #fff;
+            width: 30%;
+            height: 650px;
+            margin-top: 50px;
+            margin-left: 100px;
+            box-shadow: 15px 20px 20px #0c0808;
+        }
+        .card .card-img {
+            width: 100%;
+            height: 300px;
+            overflow: hidden;
+            position: relative;
+        }
+        .card .card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: all 0.5s;
+        }
+        .card .card-body {
+            padding: 0 15px;
+        }
+        .card .card-body h1 {
+            text-align: center;
+            font-size: 40px;
+            color: rgb(3, 92, 3);
+            text-decoration: underline 2px wavy;
+        }
+        .card .card-body p {
+            font-size: 20px;
+            color: rgb(2, 37, 2);
+        }
+        .card .card-body .btn {
+            display: inline-block;
+            background-color: #000;
+            color: #fff;
+            padding: 15px 20px;
+            text-decoration: none;
+            border-radius: 20px;
+            font-size: 20px;
+        }
+        .card .card-body .btn:hover {
+            background-color: #222;
+        }
+        .card .card-img:hover  img {
+            transform: scale(1.5);
+        }
+        .card-img .shade{
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            transition: all 1s;
+            opacity:0;
+            background-color: #07070a;
+
+        }
+        .card-img:hover .shade{
+           opacity: 0.6;
+        }
+        .card-img .dont{
+            position: absolute;
+            height: 300px;
+            width: 100%;
+            opacity: 0;
+            justify-content: center;
+            align-items: center;
+            color: #f71111;
+            overflow: hidden;
+
+       }
+        .card-img:hover .dont{
+            opacity: 6;
+            
+       }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="card-img">
+            <img src="img/download (2).jpg" alt="">
+            <div class="shade"></div>
+            <div class="dont">
+                <h1>Don't Fill the Form</h1>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Temporibus, delectus.</p>
+            </div>
+        </div>
+        <div class="card-body">
+            <h1>The Nature</h1>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto cum error eius voluptatibus alias sequi blanditiis itaque numquam, consequatur ut non esse nulla rerum tempore ea, sapiente id! Incidunt id error consequatur, placeat maxime est consectetur blanditiis quas, esse numquam eveniet ullam et doloribus accusantium repudiandae sunt sed aperiam quaerat!
+            </p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+    </div>
+</body>
+</html>

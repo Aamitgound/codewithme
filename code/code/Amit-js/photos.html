@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bootstrap-5.3.5-dist/css/bootstrap.css">
+</head>
+<style>
+    .container {
+        width: 970px;
+        height: 600px;
+        display: flex;
+        gap: 50px;
+        margin: 30px auto;
+        border: 10px solid rgb(172, 172, 134);
+        background-color: #ddc8c8;
+        margin-left: 0;
+    }
+
+    .smaller-imgs {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .smaller-imgs div {
+        width: 150px;
+        height: 100px;
+        border: 3px solid black;
+        transition: border-color 0.3s ease;
+
+    }
+
+    .smaller-imgs div img {
+        width: 100%;
+        height: 100%;
+        transition: transform 0.3s ease;
+    }
+
+    .smaller-imgs div .active {
+        border-color: gray;
+    }
+    .smaller-imgs div:hover img {
+        transform: scale(1.1);
+    }
+    .bigger-imgs {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+        position: relative;
+
+    }
+
+    .bigger-imgs div {
+        display: none;
+        opacity: 0;
+        transition: opacity 1s ease-in-out;
+        position: absolute;
+    }
+    .bigger-imgs div.active {
+        display: block;
+        opacity: 1;
+
+    }
+
+    .bigger-imgs div img {
+        width: 750px;
+        height: 480px;
+        object-fit: cover;
+        transition: transform 0.5s ease-in-out;
+    }
+    .bigger-imgs div.active img {
+        transform: scale(1.0);
+    }
+     .two {
+        background-color: #cabdbd;
+        height: 600px;
+        width: 930px;
+        padding-left: 0;
+        margin: 0;
+        
+     }
+</style>
+<body>
+    <div class="two">
+
+        <div class="container">
+            <div class="smaller-imgs">
+                <div data-img="img1" class="active">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoFRQjM-wM_nXMA03AGDXgJK3VeX7vtD3ctA&s" alt="">
+                </div>
+                <div data-img="img2">
+                    <img src="https://images.unsplash.com/photo-1575936123452-b67c3203c357?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aW1hZ2V8ZW58MHx8MHx8fDA%3D" alt="" width="275">
+                </div>
+                <div data-img="img3">
+                    <img src="https://buffer.com/library/content/images/size/w1200/2023/10/free-images.jpg" alt="" width="275">
+                </div>
+                <div data-img="img4">
+                    <img src="https://cdn.pixabay.com/photo/2024/05/26/10/15/bird-8788491_1280.jpg" alt="" width="275">
+                </div>
+                <div data-img="img5">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmwla6vUQK67X5KHksARyVrL4Evo509hBcCA&s" alt="" 275>
+                </div>
+            </div>
+
+            <div class="bigger-imgs">
+                <div id="img1" class="active">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoFRQjM-wM_nXMA03AGDXgJK3VeX7vtD3ctA&s" alt="">
+                </div>
+                 <div id="img2">
+                   <img src="https://images.unsplash.com/photo-1575936123452-b67c3203c357?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aW1hZ2V8ZW58MHx8MHx8fDA%3D" alt="" width="275">
+                </div>
+                <div id="img3">
+                   <img src="https://buffer.com/library/content/images/size/w1200/2023/10/free-images.jpg" alt="" width="275">
+                </div>
+                <div id="img4">
+                   <img src="https://cdn.pixabay.com/photo/2024/05/26/10/15/bird-8788491_1280.jpg" alt="" width="275">
+                </div>
+                <div id="img5">
+                   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmwla6vUQK67X5KHksARyVrL4Evo509hBcCA&s" alt="" 275>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        const smallerImgs = document.querySelectorAll(".smaller-imgs div");
+        const biggerImgs = document.querySelectorAll(".bigger-imgs div");
+
+        smallerImgs.forEach(div_img => {
+            div_img.addEventListener("click", function() {
+                smallerImgs.forEach(img =>img.classList.remove("active"));
+                biggerImgs.forEach(img =>img.classList.remove("active"));
+                
+                div_img.classList.add("active");
+
+                const imgId = div_img.getAttribute("data-img");
+                const biggerImg = document.getElementById(imgId);
+
+                biggerImg.classList.add("active");
+            });
+        });
+
+  // var elements = document.getElementsByClassName("smaller-img");
+
+// Declare a loop variable
+// var i;
+
+// Full-width images
+// function one() {
+    // for (i = 0; i < elements.length; i++) {
+    // elements[i].style.msFlex = "100%";  // IE10
+    // elements[i].style.flex = "100%";
+//   }
+// }
+
+// Two images side by side
+// function two() {
+//   for (i = 0; i < elements.length; i++) {
+    // elements[i].style.msFlex = "50%";  // IE10
+    // elements[i].style.flex = "50%";
+//   }
+// }
+
+// Four images side by side
+// function four() {
+//   for (i = 0; i < elements.length; i++) {
+    // elements[i].style.msFlex = "25%";  // IE10
+    // elements[i].style.flex = "25%";
+//   }
+// }
+
+    </script>
+</body>
+</html>

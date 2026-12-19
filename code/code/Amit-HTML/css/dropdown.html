@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/regular.min.css">
+    
+    <style>
+         body{
+            margin: 0;
+            font-family: "Poppins", serif;
+            /* font-weight: bold; */
+            font-style: normal;
+         }
+        .no{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 5px 25px;
+            background:linear-gradient(black,rgb(212, 27, 27));
+            position:relative;
+        }
+        .no .on{
+            text-decoration: none;
+            font-size: 35px;
+            /* font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; */
+            background: linear-gradient(white,#fff);
+            color: transparent;
+            background-clip: text;
+            
+            
+        }
+        .non{
+            list-style: none;
+            display: flex;
+            padding: 0px;
+            margin: 0px;
+        }
+        .non li a{
+            display: inline-block;
+            padding: 20px 10px;
+            text-decoration: none;
+            font-size: 15px;
+            color: #e9e9f3;
+            text-transform: capitalize;
+
+        }
+        .non li a:hover{
+            color: #f05c06;     
+        }
+        i {
+            color: #fff;
+            font-size: 15px;
+        }
+        .dropdawn{
+           position: relative;
+            z-index: 10 ;
+        }
+        .dropdawn> .dropdawn-st{
+            position: absolute;
+            top: 100%;
+            left: o;
+            list-style: none;
+            display: none;
+            transition: all 2s;
+            padding: 0         ;
+            margin: 0;
+            background: red;
+            z-index: 1;
+
+            
+        }
+        .dropdawn:hover > .dropdawn-st{
+            display: block;
+        }
+        .banner {
+            width: 100%;
+            height: 800px;
+            background-image:url(https://media.istockphoto.com/id/1251629816/photo/the-perfect-setting-to-complete-work.webp?b=1&s=170667a&w=0&k=20&c=e8mSv3z6PhT18EUmzgtdMCbQecYzhHoqu_ts8tFdN6c=);
+            background-repeat: no-repeat;
+            background-size:cover;
+            background-position: center;
+            position: relative;
+            z-index:1;
+        }
+        .dropdawn:hover .mt{
+            transform: rotate(180deg);
+
+        }
+        .tag {
+            display: flex;
+        }
+        .tag i{
+            padding: 5px;
+            margin:0px;
+            /* font-weight: bold; */
+            font-size: large;
+
+        }
+        .tag i:hover{
+            color: blue;
+        }
+        .banner * {
+            margin: 0;
+            padding: 0;
+        }
+        .banner .banner-content{
+            position:absolute;
+            top: 10%;
+            left: 20px;
+            transform: translate(-50% 0);
+            width: 60%;
+            color: #00b7ff;
+        }
+        
+        .banner .banner-content h1{
+            font-size: 50px;
+        }
+        
+        .banner .banner-content .btn{
+            display: inline-block;
+            background:#000;
+            margin-left: 300px;
+            padding: 15px;
+            border-radius: 37%;
+            font-size: 20px;
+            border: 1px solid black;
+            text-decoration: none;
+            color: #fff;
+        }
+        .banner .banner-content .btn:hover{
+            background: rgba(53, 49, 49, 0.4);
+        }
+        .banner .banner-content p{
+            font-size: larger;
+            font-weight: bold;
+            font-style:oblique;
+            color: #fff;
+            font-family:LUNI TOOL STINY;
+        }
+        .banner .banner-shadow {
+            position: absolute;
+            width: 100%;
+            height: 800px;
+            background-color: rgba(18, 17, 17, 0.5);
+        }
+        .mega .mega-menu{
+            position:absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            background-color:transparent;
+            color: #fff;
+            padding: 20px;
+            justify-content: center;
+            align-items: center;
+            display: none;
+            z-index: 20;
+        }
+        .mega:hover .mega-menu{
+            display: flex;
+        }
+        *{
+            box-sizing: border-box;
+        }
+        
+    </style>
+</head>
+<body>
+    <nav class="no">
+        <a href="#" class="on">
+            CodingNepal
+        </a>
+        <ul class="non">
+            <li class="dropdawn"><a href="#">
+                <i class="fa-solid fa-house"></i>
+                Home
+                <i class="fas fa-chevron-down mt"></i>
+            </a>
+                <ul class="dropdawn-st">
+                    <li ><a href="#">info</a></li>
+                    <li><a href="#">rasitation</a></li>
+                    <li><a href="#">rasitation</a></li>
+                </ul>
+            </li>
+            <li class="dropdawn">
+                <a href="#">
+                <!-- <i class="fas fa-circle-info"></i> -->
+               service
+                <i class="fas fa-chevron-down mt"></i>
+            </a>
+                    <ul class="dropdawn-st">
+                        <li><a href="#">
+                            <i class="fas fa-chart-pie"></i>
+                            html</a></li>
+                        <li><a href="#">css</a></li>
+                        <li><a href="#">java</a></li>
+                        <li><a href="#">pythan</a></li>
+                    </ul>
+            </li>
+            <li class="mega"><a href="#">
+                <i class="fa-solid fa-blog"></i>
+                Blogs</a>
+                <div class="mega-menu">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio, unde iste, numquam dolorem id vero exercitationem soluta obcaecati qui incidunt officia, nesciunt sed suscipit officiis deleniti voluptatibus. Fugiat architecto iure vero quasi totam amet quam recusandae repellendus quas, libero nihil labore expedita sed quaerat dolorem illum obcaecati dolore, excepturi quia doloremque vitae, ullam reprehenderit eum. Soluta sunt amet eius, voluptatem provident, recusandae adipisci similique cumque fuga vitae quaerat culpa. Enim, dicta incidunt. Modi qui ipsum quisquam veniam dicta ratione exercitationem ex! Esse repudiandae laudantium saepe eligendi quia nulla non tempore, repellendus sed veniam quas deserunt. Nostrum qui magnam repellat rerum?</p>
+                </div>
+            </li>
+            <li><a href="#">
+                <!-- <i class="fa-brands fa-instagram"></i> -->
+                <i class="fa-brands fa-whatsapp"></i>
+                Contact</a></li>
+            <li><a href="#">
+                <!-- <i class="fas fa-feedback"></i> -->
+                <i class="fa-regular fa-image"></i>
+                Feedback</a></li>
+        </ul>
+        <ul  >
+            <input type="text" name="search" id="search">
+            <button type="search" id="search">
+                <i class="fa-solid fa-magnifying-glass" style="color: black;"></i>
+                </button>
+                
+        </ul>
+            <ul class="tag">
+              <a href="">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a href="">
+                  <i class="fa-brands fa-facebook"></i>
+              </a>
+              <a href="">
+                  <i class="fa-brands fa-facebook-messenger"></i>
+              </a>
+              <a href="">
+                  <i class="fa-brands fa-twitter"></i>
+              </a>
+              <a href="">
+                  <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href="https://www.youtube.com/">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+            </ul>
+        
+    </nav>
+    <div class="banner">
+        <div class="banner-shadow"></div>
+              <div class="banner-content">
+                <h1>Welcome to Our Website</h1>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus, officiis! Inventore illum explicabo assumenda est earum cupiditate, eos architecto placeat repellat, nihil corporis pariatur illo quos possimus dolor cumque eius doloribus obcaecati, ipsa cum! Veritatis accusamus ipsa earum omnis pariatur dolorem consectetur veniam dignissimos autem temporibus nesciunt, dicta optio. Provident impedit optio quaerat error culpa soluta asperiores quam deleniti, ex in eos dolor quisquam dicta nobis expedita non harum aliquid ipsam! Quidem magnam vel quis velit aliquam inventore, magni sed assumenda non optio quia ex placeat beatae ipsam voluptatibus. Asperiores nihil sed, quae repellendus laudantium vitae suscipit tempora accusantium accusamus.
+                </p>
+                <a href="#" class="btn">Login</a>
+            </div>
+    
+    </div>
+</body>
+</html>
+

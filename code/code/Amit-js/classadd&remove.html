@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        margin: 0;
+        background-color: #66656573;
+    }
+    .pop {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        border: 2px solid #000;
+        padding: 10px;
+        background: linear-gradient(#a9e2db, rgb(143, 129, 219), #292222);
+        border: 20px
+    }
+    h1 {
+        font-size: 50px;
+        background: linear-gradient(#a8af63, #8f2c7e);
+        color: transparent;
+        background-clip: text;
+    }
+    .btn-show, .btn-hide {
+        display: inline-block;
+        background-color: #000000;
+        color: #fff;
+        padding: 10px 20px;
+        border-radius: 30px;
+        border: none;
+    }
+    button {
+         display: inline-block;
+        background-color: #000000;
+        color: #fff;
+        padding: 10px 20px;
+        border-radius: 30px;
+        border: none;
+    }
+    .hide {
+        display: none;
+    }
+</style>
+<body>
+    <button class="btn-show">Show Content</button>
+    <button class="btn-hide">Hide Content</button>
+    <div class="pop">
+        <h1>Welcome To Website</h1>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro magnam perferendis eligendi odit asperiores, ea voluptatum? Molestias est, maiores facilis pariatur labore voluptate natus aut atque in, soluta ex recusandae modi laboriosam aperiam. Illum tempore ullam quisquam fuga quas voluptas sed deserunt alias officiis, nemo, possimus incidunt amet consectetur dolorem temporibus eius neque exercitationem sapiente eos quo omnis! Voluptate quae eaque autem rerum id architecto, ut voluptates sit? Dicta similique ipsum nesciunt distinctio necessitatibus porro animi, maiores officia saepe ex sit consectetur illo? Repellendus quod exercitationem, nostrum alias enim eligendi earum dicta cupiditate facilis. Expedita sunt aut necessitatibus quod corporis!
+        </p>
+        <button>Read More</button>
+    </div>
+
+    <script>
+        const showBtn = document.querySelector(".btn-show");
+        const hideBtn = document.querySelector(".btn-hide");
+        const pop = document.querySelector(".pop");
+
+        showBtn.addEventListener("click", function(){
+            pop.classList.add("show");
+            pop.classList.remove("hide");
+        })
+        hideBtn.addEventListener("click", function(){
+            pop.classList.add("hide");
+            pop.classList.remove("show");
+        })
+    </script>
+
+</body>
+</html>

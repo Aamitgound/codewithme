@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        const table = [];
+         let ismore = true;
+         while (ismore) {
+            table.push(parseInt(prompt("enter a value")));
+            ismore = confirm("Do you wantto add more numbers");
+         };
+         let output = "<table border = '1'> <tr>";
+            for (let i = 0; i < table.length; i++) {
+                output += "<td>";
+                    for (let j = 0; j <= 10; j++) {
+                        output += `${table[i]} * ${j} = ${table[i] * j} <br>`;
+                    }
+                    output += "</td>";
+            }
+            output += "</table> </tr>";
+            document.write(output);
+    </script>
+</body>
+</html>

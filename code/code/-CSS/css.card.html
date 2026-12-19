@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color: #aaa;
+    }
+    *{
+        box-sizing: border-box;
+    }
+    .Wrapper{
+        display: flex;
+        gap: 15px;
+        padding: 0 20px;
+    }
+    .card{
+        width: 25%;
+        border: 2px solid black;
+        transition: all 1s;
+    }
+    .card:hover{
+        transform: translatey(50px);
+        box-shadow: -20px -15px -30px #000;
+    }
+    .card .card-img{
+        width: 100%;
+        height: 300px;
+        overflow: hidden;
+
+    }
+    .card .card-img img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transform: all 2s;
+    }
+    .card .card-img:hover img{
+        transform: scale(1.5);
+    }
+    .card .card-body{
+        background: linear-gradient(#fff,#b12424);
+        padding: 0 20px;
+    }
+    .card .card-body h1{
+        text-align: center;
+        font-size: 40px;
+        margin: 0;
+        background: linear-gradient(#f00 #000);
+        background-clip: text;
+        color: black;
+    }
+    .card .card-body a :hover{
+        display: inline-block;
+        background-color: rgb(38, 0, 255);
+        padding: 15px 20px;
+        color: #000
+        text-decoration: none;
+        border-radius: 20px;
+    }
+    .card .card-body a :hover{
+        background-color: transparent;
+    }
+
+</style>
+<body>
+    <div class="Wrapper">
+
+        <div class="card">
+            <div class="card-img">
+                <img src="https://wallpapers-clan.com/wp-content/uploads/2024/06/futuristic-black-glowing-car-desktop-wallpaper-preview.jpg" alt="">
+            </div>
+            <div class="card-body">
+                <h1>IDRISI HTML</h1>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Labore porro fuga architecto ducimus unde culpa est nostrum cumque ad officia, consequuntur quibusdam quos, nulla aliquid dignissimos exercitationem beatae rerum illum.</p>
+                <a href="#"> Learn More</a>                
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-img">
+                <img src="https://wallpapers-clan.com/wp-content/uploads/2024/06/futuristic-black-glowing-car-desktop-wallpaper-preview.jpg" alt="">
+            </div>
+            <div class="card-body">
+                <h1>IDRISI HTML</h1>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Labore porro fuga architecto ducimus unde culpa est nostrum cumque ad officia, consequuntur quibusdam quos, nulla aliquid dignissimos exercitationem beatae rerum illum.</p>
+                <a href="#"> Learn More</a>                
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-img">
+                <img src="https://wallpapers-clan.com/wp-content/uploads/2024/06/futuristic-black-glowing-car-desktop-wallpaper-preview.jpg" alt="">
+            </div>
+            <div class="card-body">
+                <h1>IDRISI HTML</h1>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Labore porro fuga architecto ducimus unde culpa est nostrum cumque ad officia, consequuntur quibusdam quos, nulla aliquid dignissimos exercitationem beatae rerum illum.</p>
+                <a href="#"> Learn More</a>                
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-img">
+                <img src="https://wallpapers-clan.com/wp-content/uploads/2024/06/futuristic-black-glowing-car-desktop-wallpaper-preview.jpg" alt="">
+            </div>
+            <div class="card-body">
+                <h1>IDRISI HTML</h1>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Labore porro fuga architecto ducimus unde culpa est nostrum cumque ad officia, consequuntur quibusdam quos, nulla aliquid dignissimos exercitationem beatae rerum illum.</p>
+                <a href="#"> Learn More</a>                
+            </div>
+        </div>
+    </div>
+   </body>
+</html>

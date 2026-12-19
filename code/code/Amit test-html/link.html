@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            height:900px;
+            padding: 0;
+            margin: 0;
+            /* width: 1900px; */
+        }
+        :root {
+            --banner-width: 100%
+        }
+        .wrapper {
+            width: var(--banner-width);
+            height:100%;
+            /* border: 2px solid #000; */
+            overflow: hidden;
+            position: relative;
+        }
+        .wrapper .wrapper-inner {
+            width: calc(var(--banner-width) * 10);
+            height: 200px;
+            display: flex;
+            position: absolute;
+            animation: ban 50s infinite;
+        }
+        .wrapper .wrapper-inner .box {
+            width: calc(var(--banner-width));
+            height: 100%;
+            position: relative;
+
+        }
+        
+        @keyframes ban {
+            0%, 10%, 100%{
+                left: 0;
+            }
+            12%, 20%{
+                left: -100%; 
+            }
+            22%, 30%{
+                left: -200%;
+            }
+            32%, 40%{
+                left: -300%;
+            }
+            42%, 50%{
+                left: -400%;
+            }
+            52%, 60%{
+                left: -500%; 
+            }
+            62%, 70%{
+                left: -600%;
+            }
+            72%, 80%{
+                left: -700%;
+            }
+            82%, 90%{
+                left: -800%;
+            }
+            92%, 100%{
+                left: -900%;
+            }
+        }
+       
+        
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="wrapper-inner">
+            <div class="box box-blue">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/KrxBQAXWJwo?si=yY164nkqz8dL4a90" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>  
+            </div>
+            <div class="box box-red"><iframe width="560" height="315" src="https://www.youtube.com/embed/JBwhTKaCFEo?si=9igzYeXq9iVk7MP8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+            <div class="box box-green"> </div>
+            <div class="box box-brown">  </div>
+            <div class="box box-yellow"> </div>
+            <div class="box box-black"> </div>
+            <div class="box box-pink">  </div>
+            <div class="box box-purpule"> </div>
+            <div class="box box-orenge"></div>
+       </div>
+    </div>
+</body>
+</html>

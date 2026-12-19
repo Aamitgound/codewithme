@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        body{
+            padding: 0px;
+            margin: 0px;
+            
+        }
+        .nav{
+            display: flex;
+            justify-content: space-between;
+            background:#fff;
+            padding: 10px;
+            position: relative;
+        }
+        .navbar-nav{
+            display: flex;
+            list-style: none;
+            padding:20px;
+        
+            font-weight:10px;
+        }
+        .navbar{
+            padding: 20px;
+            padding-left: 40px;
+            
+        }
+        /* .navbar img{
+            width: 300px;
+        } */
+        .navbar-nav li a{
+            text-decoration: none;
+            padding: 30px;
+            font-size: 25px;
+            font-weight:20px ;
+            color: #000;
+        }
+        .navbar-nav li a:hover{
+            color: #00ff;
+        }
+        .button a{
+            border: 1px solid rgb(3, 243, 163);
+            background: rgb(3, 243, 163);
+            border-radius: 20px;
+            padding: 20px;
+            margin: 40px;
+            margin-top: 30px;
+            list-style: none;
+            text-decoration: none;
+            font-size: 25px;
+            font-weight: bold;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        .button{
+            padding: 20px;
+
+        }
+        .banner{
+            background-image: url(https://ecolife.posthemes.com/images/bkg_list_header.jpg);
+            height: 700px;
+            position: relative;
+        }
+        .banner-content{
+            position: absolute;
+            top: 200px;
+            left:200px;
+            
+        }
+        .banner-content h1{
+            position: relative;
+            left: 40px;
+            font-size: 70px;
+            color: #fff;
+
+        }
+        .banner-content p{
+            font-size:35px;
+            position: relative;
+            right: 1px;
+            color: #fff;
+        } 
+        .banner-content a{
+            background: rgb(6, 245, 145);
+            padding: 25px;
+            border-radius: 40px;
+            font-size: 25px;
+            text-decoration: none;
+            position: absolute;
+            left: 550px;
+        }
+        span{
+            position: relative;
+            left: 190px;
+        }
+        .mega .mega-menu{
+            display:none;
+            position: absolute;
+            top: 100%;
+            width:900px;
+            background-color:#1ef1b2;
+            color: #fff;
+            z-index: 20;
+            justify-self:center;
+            align-items: center;
+           
+            
+        }
+        .mega:hover .mega-menu{
+            display: flex;
+        
+        }
+        .mega .mega-menu .box{
+            width:50%;
+            border-right: 1px solid #000;
+            padding-left:0px;
+           
+        }
+        .mega .mega-menu .box img{
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+        }
+        .mega .mega-menu .box li{
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            font-size: 30px;
+            box-sizing: border-box;
+        }
+        .mega .mega-menu .box h1{
+            justify-self:center;
+            align-items: center;
+            color: #ff0;
+            font-size: 30px;
+            font-weight: bolder;
+            font-style:oblique;
+            text-decoration:underline;
+
+        }
+        .mega .mega-menu .box li a {
+            text-transform: capitalize;
+        }
+        .mega:hover .mt{
+            transform: rotate(-180deg);
+            transition: 1s;
+        
+        }
+        .mt{
+            font-size: 20px;
+        }
+       
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <a href="#" class="navbar">
+            <img class="img" src="https://ecolife.posthemes.com/images/logo-black.jpg" alt="" width="200px">
+        </a>
+        <ul class="navbar-nav">
+            <li class="mega"><a href="#">Demos
+                <i class="fas fa-chevron-down mt"></i>
+            </a>
+            <div class="mega-menu">
+                <div class="box">
+                    <h1>Computer</h1>
+                    <ul>
+                        <li><a href="#">HTML</a></li>
+                        <li><a href="#">Java</a></li>
+                        <li><a href="#">CSS</a></li>
+                        <li><a href="#">Pythan</a></li>
+                    </ul>
+                </div>
+                <div class="box">
+                    <h1>Computer</h1>
+                    <ul>
+                        <li><a href="#">HTML</a></li>
+                        <li><a href="#">Java</a></li>
+                        <li><a href="#">CSS</a></li>
+                        <li><a href="#">Pythan</a></li>
+                    </ul>
+                </div>
+            </div>
+            </li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Support</a></li>
+        </ul>
+        <ul class="button">
+            <a href="#">Purchase $48</a>
+        </ul>
+    </nav>
+    <div class="banner">
+        <div class="banner-content">
+            <h1>Ecolife - Prestashop Elementor theme</h1>
+            <p>Ecolife is a clean, modern, user friendly, responsive and highly customizable Prestashop Theme,<br><span>built for especially for your Prestashop multi purpose store.</span> </p>
+            <a href="#">Explore now</a>
+        </div>
+    </div>
+</body>
+</html>

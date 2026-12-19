@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #aaa;
+            padding: 0 15px;
+            position: relative;
+        }
+        .navbar .logo {
+            text-decoration: none;
+            font-size: 30px;
+            color: #000000;
+            font-weight: bold;
+        }
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            padding: 0;
+            margin: 0;
+        }
+        .navbar ul li a {
+            display: inline-block;
+            padding: 15px 20px;
+            color: #fff;
+            font-size: 15px;
+            text-decoration: none;
+        }
+        .navbar ul > li:hover > a,
+        .navbar ul li a:hover {
+            color: #000;
+            background-color: #fff;
+        }
+        i {
+            color: #f00;
+            font-size: 15px;
+        }
+        .navbar .dropdown {
+            position: relative;
+        }
+        .navbar .dropdown .dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            list-style: none;
+            text-decoration: none;
+            background-color: #000;
+            text-transform: capitalize;
+            text-align: center;
+            width: 100%;
+            z-index: 1;
+        }
+       
+        .dropdown:hover .dropdown-menu{
+            display: block;
+        }
+        .navbar .dropdown-2 {
+            position: relative;
+        }
+        .navbar .dropdown-2 .dropdown-menu-2 {
+            display: none;
+            position: absolute;
+            top: 0;
+            left: 100%;
+            list-style: none;
+            text-decoration: none;
+            background-color: #000;
+            text-transform: capitalize;
+            text-align: center;
+            width: 100%;
+        }
+       
+        .dropdown-2:hover .dropdown-menu-2{
+            display: block;
+        }
+        .toggle {
+            color: #000;
+            transition: all 1s;
+        }
+        .dropdown:hover .toggle {
+            transform: rotate(-180deg);
+        }
+        .banner{
+            width: 100%;
+            height: 800px;
+            background-color: #aaa;
+            background-image: url(https://img.freepik.com/premium-vector/gym-t-shirt-design_1085708-4043.jpg);
+            background-repeat:no-repeat;
+            background-size: cover;
+            background-position: center;
+            position:relative;
+            
+        }
+        .banner-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60%;
+            /* background-color: #fff; */
+        }
+        .banner-content h1 {          
+            color: #fff;
+            font-size: 80px;
+            font-style: italic;
+        }
+        .banner .banner-content .btn {
+            display: inline-block;
+            background-color: #fff;
+            color: #000;
+            padding: 15px 20px;
+            text-decoration: none;
+            font-size: 20px;
+            border-radius: 20px;
+            transition: all 0.10s;
+            z-index:;
+        }
+        .banner .banner-content .btn:hover{
+            background-color: rgba(red, green, blue, alpha);
+            color: #fff;
+            transform: translate(-5px);
+        }
+        .banner .banner-shadow{
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(red, green, blue, alpha);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#" class="logo">
+            Idrisi Inport & Export
+        </a>
+        <ul>
+            <li class="dropdown"><a href="#">
+                <!-- <i class="fa-solid fa-house"></i> -->
+                <i class="fas fa-house"></i>
+                Home
+                <i class="fas fa-chevron-down toggle"></i>
+            </a>
+            <ul class="dropdown-menu">
+                <li><a href="#">
+                    photose
+                </a></li>
+                <li><a href="#">voice</a></li>
+                <li><a href="#">habbits</a></li>
+                <li class="dropdown-2">
+                    <a href="#">
+                        songs
+                        
+                    </a>
+                    <ul class="dropdown-menu-2">
+                        <li><a href="#">Arjit Singh</a></li>
+                        <li><a href="#">Arjit Singh</a></li>
+                        <li><a href="#">Arjit Singh</a></li>
+                    </ul>
+                </li>
+            </ul>
+         </li>
+            <li class="dropdown"><a href="#">
+                <i class="fa-solid fa-address-card"></i>
+                About Us
+            </a>
+            <ul class="dropdown-menu">
+                <li><a href="#">voice</a></li>
+                <li><a href="#">habbits</a></li>
+                <li class="dropdown-2">
+                    <a href="#">
+                        moblie
+                    </a> 
+                    <ul class="dropdown-menu-2">
+                        <li><a href="#">Arjit Singh</a></li>
+                        <li><a href="#">Arjit Singh</a></li>
+                        <li><a href="#">Arjit Singh</a></li>
+                    
+                    </ul>
+                </li>
+            </ul>
+         <li class="dropdown">
+            <a href="">     
+        <!-- <i class="fa-brands fa-servicestack"></i> -->
+                <i class="fab fa-servicestack"></i>
+                Our Service
+            </a>
+            <ul class="dropdown-menu">
+                <li><a href="#">voice</a></li>
+                <li><a href="#">habbits</a></li>
+                <li class="dropdown-2"><a href="#">songs</a>
+                    <ul class="dropdown-menu-2">
+                       <li><a href="#">voice</a></li>
+                       <li><a href="#">habbits</a></li>
+                       <li><a href="#">songs</a></li>
+                       <li><a href="#">moblie</a></li> 
+                    </ul>
+                </li>
+            </ul>
+         </li>
+              <li class="dropdown"><a href="#"> Contact Us</a>
+            <ul class="dropdown-menu">
+                <li><a href="#">moblie</a></li>
+                <li><a href="#">habbits</a></li>
+                <li><a href="#"> boss</a></li>
+                <li>`<a href="#">songs</a></li>
+            </ul>
+            </li>
+        </ul>
+    </nav>
+    
+    <div class="banner">
+        <div class="banner-shadow"></div>
+        <div class="banner-content">
+            <h1>Welcome To <span>Idrisi</span> Company</h1>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae et sapiente corporis alias deleniti suscipit ipsum ratione tempora unde voluptas facere voluptatem quidem adipisci, exercitationem enim eum veritatis temporibus quasi voluptatibus possimus. Doloribus blanditiis dolorem fugit facilis consequuntur? Sint qui pariatur sunt odit similique. Explicabo, tempora at. Facere harum ipsa corrupti earum pariatur vitae consequuntur officiis quia adipisci aliquid, repellendus error nihil beatae, odio officia molestias possimus quibusdam quasi illo aspernatur molestiae velit ut? Explicabo possimus sunt sed, magnam deserunt quos ex voluptas eum doloremque unde minus eaque. Doloribus porro tempore eius voluptatum quo culpa saepe dignissimos in quas molestias.
+            </p>
+            <a href="#" class="btn">LogIn </a>
+        </div>
+    </div>
+</body>
+</html>

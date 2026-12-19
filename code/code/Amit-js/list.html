@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p class="para1"></p>
+    <p class="para2"></p>
+
+    <ul id="list"></ul>
+    <script>
+
+        const para1= document.getElementsByClassName("para1");
+        const para2= document.getElementsByClassName("para2");
+        
+        para1[0].textContent = "Hiiiiiii";
+        para1[0].style.textAlign = "center";
+        para1[0].style.backgroundColor = "purple";
+        para1[0].style.fontSize = "50px";
+        para1[0].style.color = "yellow";
+
+        const list = document.getElementById("list");
+        const listValue = ["('.')", "('-')", "(',')"];
+        for (let i=0; i<listValue.length; i++) {
+            list.innerHTML += `<li>${listValue[i]}</li>`;
+        };
+        list[0].style.listStyle = "none";
+    </script>
+</body>
+</html>

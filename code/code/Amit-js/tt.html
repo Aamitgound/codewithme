@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .tab-area {
+        width: 88%;
+        margin: 10px auto;
+    }
+    .tabs-btn {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center ;
+    }
+    .tabs-btn button {
+        border: none;
+        border-radius: 30px;
+        background-color: #fff;
+        color: black;
+        padding: 10px 15px;
+        cursor: pointer;
+    }
+    .active {
+        background-color: #000 !important;
+        color: #ddd !important;
+    }
+    .tab-content {
+        display: none;
+
+    }
+    .tab-content img {
+        width: 100%;
+        height: 520px;
+        object-fit: cover;
+        display: block;
+        margin: 0 auto;
+    }
+</style>
+<body>
+    <div class="tab-area">
+       <div class="tabs-btn">
+        <button data-tab="tab1" class="active">tab 1</button>
+        <button data-tab="tab2">tab 2</button>
+        <button data-tab="tab3">tab 3</button>
+        <button data-tab="tab4">tab 4</button>
+        <button data-tab="tab5">tab 5</button>
+        <button data-tab="tab6">tab 6</button>
+       </div>
+       <div class="tab-content" id="tab1" style="display: block;">
+        <h1>This is Gwagon (Mercedes-Benz's new brand)</h1>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Culpa, aliquam veniam illum magnam sit placeat et qui omnis nesciunt maxime, nihil aliquid dolor impedit aperiam alias commodi dolorum illo neque voluptates. Necessitatibus earum dolorem officia laboriosam architecto dolor at repellat. Deleniti eaque dolores libero, reprehenderit, distinctio.</p>
+        <img src="https://etimg.etb2bimg.com/thumb/msid-104002363,imgsize-46044,width-1200,height-765,overlay-etauto/passenger-vehicle/mercedes-benz-india-launches-exclusive-amg-g-63-grand-edition-starting-at-inr-4-cr.jpg" alt="Mercedes-Benz Gwagon">
+       </div>
+       <div class="tab-content" id="tab2">
+        <h1>This is the new electric Audi (India's No.1 brand Q5)</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deleniti delectus ad ea illum, natus corrupti dolores et tempora ipsa architecto tenetur accusamus quo vero ut, iure asperiores soluta reiciendis voluptatibus.</p>
+        <img src="https://cdni.autocarindia.com/ExtraImages/20240321060601_20210420030818_2021_Audi_A6_e_tron_Concept_front_1.jpg" alt="Audi Electric Car">
+       </div>
+       <div class="tab-content" id="tab3">
+        <h1>This is Toyota Fortuner (stylish car)</h1>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laborum, cum atque maxime eius sint illo reiciendis accusamus odio at recusandae quis aspernatur, iure quos facere, nam quibusdam ab ducimus sapiente.</p>
+        <img src="https://i.ytimg.com/vi/uuVUMVe0Bcs/sddefault.jpg" alt="Toyota Fortuner">
+       </div>
+       <div class="tab-content" id="tab4">
+        <h1>This is the new Toyota GR Supra</h1>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Labore numquam, fugit minima pariatur reprehenderit molestias eveniet eum! Mollitia, a adipisci molestias asperiores cupiditate quas ipsum, necessitatibus possimus, dolor temporibus nesciunt!</p>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd4Ic0ttsz1QKHmkVRIIfiP_wdVk4JktEGSw&s" alt="Toyota GR Supra">
+       </div>
+       <div class="tab-content" id="tab5">
+        <h1>This is the new Lamborghini Aventador</h1>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Totam officia minima tempora ipsa quas debitis blanditiis, dolorem velit aperiam cumque labore fugiat! Expedita adipisci, libero alias dolor fuga corrupti consequatur?</p>
+        <img src="https://etimg.etb2bimg.com/photo/92234254.cms" alt="Lamborghini Aventador">
+       </div>
+       <div class="tab-content" id="tab6">
+        <h1>This is Rolls Royce 103X next vision</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi asperiores doloremque laborum expedita possimus facere iste at quia quas nobis ducimus veniam, ex deleniti aspernatur esse! Inventore unde reprehenderit eveniet.</p>
+        <img src="https://www.rolls-roycemotorcars.com/content/dam/rrmc/marketUK/rollsroycemotorcars_com/2-1-1-103-ex/page-properties/rolls-royce-103ex-share-image.jpg" alt="Rolls Royce 103X">
+       </div>
+    </div>
+    <script>
+        const tabsBtn = document.querySelectorAll(".tabs-btn button");
+        const tabsContent = document.querySelectorAll(".tab-content");
+        
+        tabsBtn.forEach(tab => { 
+            tab.addEventListener("click", function(){
+                // tabsBtn.forEach(btn => btn.classlist.remove("active"));
+                tabsBtn.forEach(btn => btn.classList.remove("active"));
+                tabsContent.forEach(content => content.style.display = "none");
+
+                tab.classList.add("active");
+
+                const tabId = tab.getAttribute("data-tab");
+                const tabContent = document.getElementById(tabId);
+
+                if (tabContent) {
+          tabContent.style.display = "block";
+        }
+            });
+        });
+    </script>
+</body>
+</html> 

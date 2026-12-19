@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+        }
+        :root {
+            --banner-width: 100%
+        }
+        .wrapper {
+            width: var(--banner-width);
+            height: 560px;
+            border: 2px solid #000;
+            overflow: hidden;
+            position: relative;
+        }
+        .wrapper .wrapper-inner {
+            width: calc(var(--banner-width) * 5);
+            height: 100%;
+            display: flex;
+            position: absolute;
+            animation: ban 20s infinite;
+        }
+        .wrapper .wrapper-inner .box {
+            width: calc(var(--banner-width));
+            height: 560px;
+            position: relative;
+
+        }
+        /* .wrapper .wrapper-inner .box-red {
+            background-color: #f80707;
+        }
+        .wrapper .wrapper-inner .box-green {
+            background-color: #07f807;
+        }
+        .wrapper .wrapper-inner .box-blue {
+            background-color: #070bf8;
+        }
+        .wrapper .wrapper-inner .box-brown {
+            background-color: #f85f07;
+        }
+        .wrapper .wrapper-inner .box-yellow {
+            background-color: #e8f807;
+        } */
+        @keyframes ban {
+            0%, 15%, 100%{
+                left: 0;
+            }
+            20%, 35%{
+                left: -100%;
+            }
+            40%, 55%{
+                left: -200%;
+            }
+            60%, 75%{
+                left: -300%;
+            }
+            80%, 95%{
+                left: -400%;
+            }
+        }
+        
+        .box > img {
+            position: absolute;
+            object-fit: cover;
+            width: 100%; 
+            height: 100%;
+         }
+        .wrapper .wrapper-inner .box-blue .content {
+            color: #fcf8f8;
+            position: absolute;
+            top: 50px;
+            left: 20px;
+            right: 55%;
+            z-index: 20;
+        }
+        .wrapper .wrapper-inner .box .content {
+            color: #fcf8f8;
+            position: absolute;
+            top: 50px;
+            left: 20px;
+            right: 55%;
+            z-index: 20;
+        }
+        .box::after{
+            content: "";
+             top: 0;
+             position: absolute;
+        }
+        .wrapper .wrapper-inner .box-blue .content h1 {
+            /* position: absolute; */
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 80px ;
+        }
+        .wrapper .wrapper-inner .box-blue .content p {
+            font-size: 20px;
+            font-family:Georgia, 'Times New Roman', Times, serif;
+            font-weight: 100px;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="wrapper-inner">
+            <div class="box box-red">
+                <img  src="img/12k-earth-4gdsjzy27sonty11.jpg" alt="">
+                <div class="content">
+                    <h1>Aur planet</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur voluptatem veniam facilis deserunt, quia, sunt doloribus suscipit cumque sed et ad ea assumenda laborum amet commodi, vitae ullam architecto vel ipsam illo numquam non atque voluptatibus aspernatur! Enim repellat, laboriosam fuga modi, illo nemo accusamus in ratione cumque commodi eveniet unde, reiciendis praesentium tempore doloribus. Repellendus possimus quod quisquam ipsum, tempore fugiat? Laborum at minus odio officia reprehenderit ad cum quam. Nihil, aliquam unde ex quasi fugiat quam nostrum officiis aut reiciendis ea! Similique nam odit tempore qui? Illum ratione, ea repellendus architecto eveniet sapiente delectus enim modi beatae molestias.</p>
+                </div>
+            </div>
+            <div class="box box-green">
+                <img  src="img/wallpapersden.com_dangerous-samurai-in-red-full-moon_1927x1080.jpg" alt="">
+                <div class="content">
+                    <h1>Aur planet</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur voluptatem veniam facilis deserunt, quia, sunt doloribus suscipit cumque sed et ad ea assumenda laborum amet commodi, vitae ullam architecto vel ipsam illo numquam non atque voluptatibus aspernatur! Enim repellat, laboriosam fuga modi, illo nemo accusamus in ratione cumque commodi eveniet unde, reiciendis praesentium tempore doloribus. Repellendus possimus quod quisquam ipsum, tempore fugiat? Laborum at minus odio officia reprehenderit ad cum quam. Nihil, aliquam unde ex quasi fugiat quam nostrum officiis aut reiciendis ea! Similique nam odit tempore qui? Illum ratione, ea repellendus architecto eveniet sapiente delectus enim modi beatae molestias.</p>
+                </div>
+            </div>
+            <div class="box box-blue">
+                <img  src="img/pngtree-dangerous-background-of-sailing-boats-in-the-sea-image_2069947.jpg" alt="">
+                <div class="content">
+                    <h1>Aur planet</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur voluptatem veniam facilis deserunt, quia, sunt doloribus suscipit cumque sed et ad ea assumenda laborum amet commodi, vitae ullam architecto vel ipsam illo numquam non atque voluptatibus aspernatur! Enim repellat, laboriosam fuga modi, illo nemo accusamus in ratione cumque commodi eveniet unde, reiciendis praesentium tempore doloribus. Repellendus possimus quod quisquam ipsum, tempore fugiat? Laborum at minus odio officia reprehenderit ad cum quam. Nihil, aliquam unde ex quasi fugiat quam nostrum officiis aut reiciendis ea! Similique nam odit tempore qui? Illum ratione, ea repellendus architecto eveniet sapiente delectus enim modi beatae molestias.</p>
+                </div>
+            </div>
+            <div class="box box-brown">
+                <img  src="img/pngtree-enchanting-3d-night-landscape-wallpaper-featuring-dark-mountains-trees-starry-sky-image_3655814.jpg" alt="">
+                <div class="content">
+                    <h1>Aur planet</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur voluptatem veniam facilis deserunt, quia, sunt doloribus suscipit cumque sed et ad ea assumenda laborum amet commodi, vitae ullam architecto vel ipsam illo numquam non atque voluptatibus aspernatur! Enim repellat, laboriosam fuga modi, illo nemo accusamus in ratione cumque commodi eveniet unde, reiciendis praesentium tempore doloribus. Repellendus possimus quod quisquam ipsum, tempore fugiat? Laborum at minus odio officia reprehenderit ad cum quam. Nihil, aliquam unde ex quasi fugiat quam nostrum officiis aut reiciendis ea! Similique nam odit tempore qui? Illum ratione, ea repellendus architecto eveniet sapiente delectus enim modi beatae molestias.</p>
+                </div>
+            </div>
+            <div class="box box-yellow">
+                <img  src="img/pngtree-a-dragon-is-on-the-boat-in-ocean-and-about-to-image_16314141.jpg" alt="">
+                <div class="content">
+                    <h1>Aur planet</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur voluptatem veniam facilis deserunt, quia, sunt doloribus suscipit cumque sed et ad ea assumenda laborum amet commodi, vitae ullam architecto vel ipsam illo numquam non atque voluptatibus aspernatur! Enim repellat, laboriosam fuga modi, illo nemo accusamus in ratione cumque commodi eveniet unde, reiciendis praesentium tempore doloribus. Repellendus possimus quod quisquam ipsum, tempore fugiat? Laborum at minus odio officia reprehenderit ad cum quam. Nihil, aliquam unde ex quasi fugiat quam nostrum officiis aut reiciendis ea! Similique nam odit tempore qui? Illum ratione, ea repellendus architecto eveniet sapiente delectus enim modi beatae molestias.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

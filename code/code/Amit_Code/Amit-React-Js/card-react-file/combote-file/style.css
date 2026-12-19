@@ -1,0 +1,98 @@
+.card-img-top img{
+    height: 200px;
+    width: 250px;
+    object-fit: cover;
+    overflow: hidden;
+}
+ 
+.navbar-expand-sm {
+    box-shadow: 5px  5px 5px black;
+}
+.navbar-nav li a{
+
+    justify-content:space-evenly ;
+    align-items: center;
+    color: black;
+}
+.carousel-inner img {
+    width: 100%;
+    height: 750px;
+}
+
+nav .nav-head {
+    align-items: center;
+    padding-left: 200px;
+    gap: 20px;
+}
+nav .nav-head label {
+    gap: 20px;
+}
+
+.circle-button {
+  width: 60px;
+  height: 60px;
+  background-color: rgba(0, 0, 0, 0.5); /* semi-transparent dark */
+  border: none;
+  border-radius: 50%; /* circular */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+}
+
+.circle-button:hover {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  width: 20px;
+  height: 20px;
+  background-size: 100% 100%;
+}
+
+.line {
+    padding-left: 150px;
+    padding-top: 20px;
+    margin-bottom: 30px;
+}
+ span {
+    color: brown;
+}
+
+.two .row img {
+    height: 100px;
+    width: 110px;
+    justify-content: space-evenly;
+}
+
+.About {
+    margin-left: 100px;
+    margin-top: 50px;
+    box-shadow: 15px 20px 30px  black ;
+}
+
+.About .carousel-inner img {
+    height: 500px;
+}
+
+.Tell {
+    border-radius: 50px 50px 0px 0px;
+    box-shadow: 10px 10px 50px  black;
+}
+ .Services {
+    background-color:grey;
+ }
+.Services  .row .card-img-top {
+    object-fit: cover;
+    overflow: hidden;
+}
+.Services .row img {
+    width: 100%;
+    height: 380px;
+}
+.Services  .row .card {
+    box-shadow: 10px 10px 51px black;
+    height: 550px;
+    background-color: #776f7e;
+}

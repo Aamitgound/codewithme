@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+       
+
+    }
+    .banner{
+        position: relative;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .calculator {
+        position: absolute;
+        z-index: 0;
+        width: 250px;
+        border-radius: 30px;
+        /* border: 1px solid #000; */
+        overflow: hidden;
+        background-image: url(https://media.istockphoto.com/id/1479180033/photo/digital-eye-ai-artificial-intelligence-digital-concept.jpg?s=612x612&w=0&k=20&c=5s1tl4bpMIVEv4g7Fckl2i26mfs2Rx-LzCtdaqumsz8=);
+        object-fit: cover;
+        background-size: 300px 360px;
+        overflow: hidden;
+        background-repeat: no-repeat;
+    }
+    .buttons {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+    }
+    .buttons button {
+        margin: 10px;
+        border-radius: 15px;
+        display: inline-block;
+        border: none;
+        padding: 10px 15px;
+        background-color: #444;
+        color: #FFF;
+        cursor: pointer;
+    }
+    button.operator {
+        background-color: #f555;
+    }
+    input#display {
+        font-size: 20px;
+        height: 70px;
+        background-color: #aaa;
+        color: #fff;
+        outline: none;
+        padding: 5px 10px;
+        border-top-left-radius: 30px;
+        border-bottom-right-radius: 30px;
+
+    }
+    button.clear {
+        background-color: #f55;
+
+    }
+    button.equal {
+        background-color: #22f;
+
+    }
+    button:hover {
+        opacity: 65%;
+    }
+    
+</style>
+<body>
+       <div class="banner">
+        <video width="100%" height="100%" autoplay>
+            <source src="video/83274-581386222_medium.mp4" type="video/mp4">
+        </video>
+        
+        <div class="calculator">
+            <input type="text" id="display">
+        <div class="buttons">
+            <button onclick="clearDisplay()" class="clear">C</button>
+            <button onclick="appendToDisplay('/')" class="operator">/</button>
+            <button onclick="appendToDisplay('*')" class="operator">*</button>
+            <button onclick="deleteLast()">X</button>
+        </div>
+        <div class="buttons">
+            <button onclick="appendToDisplay('7')">7</button>
+            <button onclick="appendToDisplay('8')">8</button>
+            <button onclick="appendToDisplay('9')">9</button>
+            <button onclick="appendToDisplay('-')" class="operator">-</button>
+        </div>
+        <div class="buttons">
+            <button onclick="appendToDisplay('4')">4</button>
+            <button onclick="appendToDisplay('5')">5</button>
+            <button onclick="appendToDisplay('6')">6</button>
+            <button onclick="appendToDisplay('+')" class="operator">+</button>
+        </div>
+        <div class="buttons">
+            <button onclick="appendToDisplay('3')">3</button>
+            <button onclick="appendToDisplay('2')">2</button>
+            <button onclick="appendToDisplay('1')">1</button>
+            <button onclick="calculatorResult()" class="equal">=</button> <!-- Fixed this -->
+        </div>
+        <div class="buttons">
+            <button onclick="appendToDisplay('%')" class="operator">%</button>
+            <button onclick="appendToDisplay('0')">0</button>
+            <button onclick="appendToDisplay('.')">.</button>
+        </div>
+    </div>
+
+    </div>
+    <script>
+        function appendToDisplay(calcval) {
+            const display = document.querySelector("#display");
+            let currentVal = display.value;
+            let lastChar = currentVal.slice(-1);
+            
+
+            if ("+-/*".includes(lastChar) && "+-/*".includes(calcval)) {
+                display.value = currentVal.slice(0, -1) + calcval;
+            } else if (calcval === "%") {
+                display.value = parseFloat(display.value) / 100;
+                
+            } else {
+                display.value += calcval;
+            }
+            
+        }
+        
+        function clearDisplay() {
+            document.querySelector("#display").value = "";
+
+        }
+
+        function calculatorResult() {
+            document.querySelector("#display").value = eval(document.querySelector("#display").value);
+        }
+        
+        function deleteLast() {
+            const display = document.querySelector('#display');
+            display.value = display.value.slice(0, -1);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        body{
+            margin: 0;
+            font-family: "Poppins", serif;
+            /* font-weight: bold; */
+            font-style: normal;
+         }
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            background:linear-gradient(45deg,#ff0000,#0000ff,#800080,#fff,#aaa);
+            position: sticky;
+            top: 0px;
+        }
+        .navbar .logo{
+            text-decoration: none;
+            font-size: 45px;
+            /* font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; */
+            background: linear-gradient(#f05c06,#18130d,rgb(49, 21, 17),rgb(236, 92, 9),rgb(24, 4, 4)  ,#2c150b);
+            color: transparent;
+            background-clip: text;
+        }
+        .navbar-nav{
+            list-style: none;
+            display: flex;
+            padding: 0px;
+            margin: 0px;
+        }
+        .navbar-nav li a{
+            display: inline-block;
+            padding: 25px 15px;
+            text-decoration: none;
+            font-size: 23px;
+            color: #01010f;
+            text-transform: capitalize;
+
+        }
+        .navbar > .navbar-nav li:hover > a,
+        .navbar-nav li a:hover{
+            color: #f05c06;     
+        }
+        i {
+            color: #fff;
+            font-size: 15px;
+        }
+        /* Dropdown setting */
+        .dropdown {
+            position: relative;
+        }
+
+        .dropdown > .dropdown-menu {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            list-style: none;
+            background-color: #080505;
+            padding: 0;
+            margin: 0;
+            transition: all 1s;
+            display: none;
+            z-index: 10 ;
+        }
+        .dropdown:hover > .dropdown-menu {
+            display: block;
+        }
+
+        .dropdown:hover .toggle {
+                transform: rotate(-180deg);
+        }
+
+        .toggle{
+            transition: all 0.8s;
+        }
+        .banner {
+            width: 100%;
+            height: 880px;
+            background-image: url(https://plus.unsplash.com/premium_photo-1711136314731-8c3fe1831672?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDV8Ym84alFLVGFFMFl8fGVufDB8fHx8fA%3D%3D);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            z-index: -1;
+        }
+        .banner * {
+            margin: 0;
+            padding: 0;
+        }
+        .banner .banner-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60%;
+        }
+        .banner .banner-content h1 {
+            font-size: 60px;
+            color: #f00;
+        }
+        .banner .banner-content h1 span {
+            color: #000;
+        }
+        .banner .banner-content .btn {
+            display: inline-block;
+            background-color: #000;
+            padding: 15px 25px;
+            text-decoration: none;
+            color: #fff;
+            border-radius: 30px;
+            margin-left: 300px;
+            border: 1px solid black;
+            font-size: 20px;
+        }
+        .banner .banner-content .btn:hover {
+            background-color: rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#" class="logo">
+            International Insitute
+        </a>
+        <ul class="navbar-nav">
+            <li>
+                <a href="#">
+                <!-- <i class="fa-solid fa-house"></i> -->
+                <i class="fas fa-house"></i>
+                Home
+            </a>
+            </li>
+            <li class="dropdown">
+                <a href="#">
+                <!-- <i class="fa-brands fa-discourse"></i> -->
+                Course
+                <i class="fas fa-chevron-down toggle"></i>
+            </a>
+            <ul class="dropdown-menu">
+                <li><a href="#">HTML</a></li>
+                <li><a href="#">CSS</a></li>
+                <li><a href="#">Javascript</a></li>
+                <li><a href="#">Python</a></li>
+                <li><a href="#">MYSQL</a></li>
+            </ul>
+            </li>
+            <li>
+                <a href="#">
+                <i class="fas fa-info"></i>
+                 <!-- <i class="fab fa-instagram"></i> -->
+                About us
+            </a>
+            </li>
+            <li>
+                <a href="#">
+                <i class="fa-brands fa-servicestack"></i>
+                Oure service
+            </a></li>
+            <li>
+
+                <a href="#">
+                <i class="fas fa-blog"></i>
+                blogs</a></li>
+            <li>
+                
+                    <a href="#">
+                <i class="fas fa-phone-volume"></i>
+                contact us</a></li>
+        </ul>
+    </nav>          
+        <div  class="banner">
+            <div class="banner-content">
+                <h1><span>Welcome </span>To <span>Our</span> Website</h1>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium omnis, vitae ratione corporis inventore quibusdam quia veniam. Ut quis blanditiis perferendis neque nulla voluptate distinctio dolorem culpa quo. Aliquid cumque tempora ducimus, delectus accusantium cum error dolorum, iusto alias saepe voluptatum voluptas aliquam quidem odit obcaecati quisquam temporibus dignissimos, magni ipsam officia sit cupiditate? Dolor quo, accusamus architecto, debitis doloremque similique tempora soluta iusto, nesciunt ipsa ut sequi odio. Eius tempore explicabo aliquam? Dicta modi nulla atque maiores, veniam vel architecto sint laborum cumque! Aliquam repellat saepe suscipit magnam, iure, quod error, ullam doloribus dolore repudiandae necessitatibus nihil distinctio fugiat?
+                </p>
+                <a href="#" class="btn">LogIn</a>
+            </div>
+        </div>
+</body>
+</html>

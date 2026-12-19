@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .container {
+        width: 100%;
+        height: 100%;
+    }
+    .smaller-imgs {
+        display:flex;
+        flex-direction: row;
+        gap: 10px;
+    }
+    .smaller-imgs div {
+        padding: 10px;
+        width: 100%;
+        height: 100%;
+        /* border: 10px solid black; */
+    }
+
+    .smaller-imgs div img {
+        width: 100%;
+        height: 100%;
+        transition: transform 0.5 ease;
+    }
+    .smaller-imgs div.active {
+        background-color: #867c7c;
+    }
+    .smaller-imgs div:hover img {
+        transform: scale(1.1);
+        box-shadow: 10px 10px 10px black;
+        padding-top: 5px;
+    }
+
+    .bigger-imgs {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        width: 100%;
+        position: relative;
+    }
+
+    .bigger-imgs div {
+        display: none;
+        opacity: 0;
+        transition: opacity 1s ease-in-out;
+        position: absolute;
+        top: 100px;
+    }
+    .bigger-imgs div.active {
+        display: block;
+        opacity: 1;
+
+    }
+
+    .bigger-imgs div img {
+        width: 900px;
+        height: 500px;
+        object-fit: cover;
+        transition: transform 0.5s ease-in-out;
+    }
+    .bigger-imgs div.active img {
+        transform: scale(1.0);
+    }
+</style>
+<body>
+     <div class="container">
+            <div class="smaller-imgs">
+                <div data-img="img1" class="active">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoFRQjM-wM_nXMA03AGDXgJK3VeX7vtD3ctA&s" alt="">
+                </div>
+                <div data-img="img2">
+                    <img src="https://images.unsplash.com/photo-1575936123452-b67c3203c357?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aW1hZ2V8ZW58MHx8MHx8fDA%3D" alt="" width="275">
+                </div>
+                <div data-img="img3">
+                    <img src="https://buffer.com/library/content/images/size/w1200/2023/10/free-images.jpg" alt="" width="275">
+                </div>
+                <div data-img="img4">
+                    <img src="https://cdn.pixabay.com/photo/2024/05/26/10/15/bird-8788491_1280.jpg" alt="" width="275">
+                </div>
+                <div data-img="img5">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmwla6vUQK67X5KHksARyVrL4Evo509hBcCA&s" alt="" 275>
+                </div>
+            </div>
+
+            <div class="bigger-imgs">
+                <div id="img1" class="active">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoFRQjM-wM_nXMA03AGDXgJK3VeX7vtD3ctA&s" alt="">
+                </div>
+                 <div id="img2">
+                   <img src="https://images.unsplash.com/photo-1575936123452-b67c3203c357?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aW1hZ2V8ZW58MHx8MHx8fDA%3D" alt="" width="275">
+                </div>
+                <div id="img3">
+                   <img src="https://buffer.com/library/content/images/size/w1200/2023/10/free-images.jpg" alt="" width="275">
+                </div>
+                <div id="img4">
+                   <img src="https://cdn.pixabay.com/photo/2024/05/26/10/15/bird-8788491_1280.jpg" alt="" width="275">
+                </div>
+                <div id="img5">
+                   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmwla6vUQK67X5KHksARyVrL4Evo509hBcCA&s" alt="" 275>
+                </div>
+            </div>
+        </div>
+        <script>
+            const smallerImgs = document.querySelectorAll(".smaller-imgs div");
+        const biggerImgs = document.querySelectorAll(".bigger-imgs div");
+
+        smallerImgs.forEach(div_img => {
+            div_img.addEventListener("click", function() {
+                smallerImgs.forEach(img =>img.classList.remove("active"));
+                biggerImgs.forEach(img =>img.classList.remove("active"));
+                
+                div_img.classList.add("active");
+
+                const imgId = div_img.getAttribute("data-img");
+                const biggerImg = document.getElementById(imgId);
+
+                biggerImg.classList.add("active");
+            });
+        });
+        </script>
+</body>
+</html>

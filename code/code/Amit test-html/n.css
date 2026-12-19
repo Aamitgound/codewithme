@@ -1,0 +1,31 @@
+body{
+    padding: 0;
+    margin: 0;
+    margin-left: 50px;
+    height: 7000px;
+    
+    
+}
+
+div{
+    height:50px;
+    width:500px;
+    text-align: center;
+    font-size: x-large;
+}
+.a{
+    background-color:red;
+    color:blue;
+}
+.b{
+    background-color:rgb(230, 198, 198);
+    color:blue;
+}
+.c{
+    background-color:rgb(136, 76, 76);
+    color:blue;
+}
+.d{
+    background-color:rgba(226, 64, 64, 0.61);
+    color:blue;
+}

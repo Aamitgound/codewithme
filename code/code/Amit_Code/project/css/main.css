@@ -1,0 +1,43 @@
+body{
+    background-color: #aaa;
+}
+.topbar{
+    background-color: #fef7f7;
+    color: #222;
+    padding: 8px 0;
+}
+.topbar .style{
+    border-left: 1px solid#aaa;
+    padding-left: 20px;
+}
+.topbar .dropdown-menu a{
+    color: #a17e7e;
+    text-decoration: none;
+    display: block;
+    padding: 5px 10px;
+}
+.topbar .dropdown-menu a:hover{
+    background-color: white;
+    color: #000;
+}
+/* img{
+    height: 100px;
+    width: 100px;
+} */
+.navbar-top .form-select,
+.navbar-top .form-control{
+    border: 1px solid#aaa;
+}
+.navbar-top .btn.btn-special{
+    background-image: linear-gradient(to top right, rgb(71,18,205),rgb(24,15,212));
+    color: white;
+}
+.navbar-top .btn.btn-special{
+    /* background: rgb(17, 18, 205); */
+    background-color: yellow ;
+}
+.navbar-top .btn .fas{
+    font-size: 12px;
+    margin-right: 4px;
+}
+

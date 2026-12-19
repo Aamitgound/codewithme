@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bootstrap-5.3.5-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="ab.css">
+</head>
+<style>
+    .banner{
+    background-image:url(https://i.pinimg.com/736x/11/4f/1c/114f1c5a3898297a2b8cf79d413b7339.jpg);
+    height: 500px;
+    width: 100%;
+    background-size: cover;
+    object-fit: cover;
+    background-repeat: no-repeat;
+
+}
+.midale-var {
+    padding: 18px;
+}
+.midale-var .row .col-md-6{
+    border: none;
+    width: 500px;
+    height: 43px;
+}
+.midale-var .row .col-md-6 button {
+    width: 77px;
+    height: 35px;
+    margin-right: 0px;
+    font-size: small;
+    background-image: url(https://i.pinimg.com/736x/11/4f/1c/114f1c5a3898297a2b8cf79d413b7339.jpg);
+}
+.midale-var .row .col-md-6 button i {
+    width: 9px;
+    font-size: x-small;
+}
+.midale-var .row .col-md-3 img {
+    width: 250px;
+    padding-left: 0;
+}
+.midale-var .row  .nav li a{
+    padding: 20px;
+    padding-top: 10px;
+    color: #000;
+}
+.midale-var .row .col-md-3 .nav .nav-item a i:hover {
+    transform: rotateY(180deg);
+    transition: 0.3s;
+    color: blue;
+}
+.midale-var .row i span {
+    font-size: x-small;
+}
+.midale-var .row i .blue {
+    border: 1px solid black;
+}
+.bar .container .nav .nav-item ul {
+    display: none;
+    list-style: none;
+}
+.bar .container .nav .nav-item:hover ul {
+    display: inline-block;
+    background-color: #f7cd16;
+    
+}
+.bar .container .nav .nav-item .nav-link {
+    position: relative;
+}
+.bar .container .nav .nav-item .nav-link span {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    z-index: 15;
+}
+.bar .container .nav .nav-item .a .overlay {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: #d30808;
+    z-index: 10;
+}
+</style>
+<body>
+    <div class="top-var">   
+        <div class="container-fluid">
+            <div class="row pt-2 bg-secondary bg-opacity-10">
+                <div class="col-md-10"> Hurrah! Get Free Shipping on All Orders Over $99!</div>
+                <div class="col-md-1">
+                    <div class="dropdown">
+                        <button type="button" class="btn dropdown-toggle" data-bs-toggle="dropdown">
+                          English
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="#"></a></li>
+                          <li><a class="dropdown-item" href="#">Link 2</a></li>
+                          <li><a class="dropdown-item" href="#">Link 3</a></li>
+                        </ul>
+                      </div>
+                </div>
+                <div class="col-md-1">
+                    <div class="dropdown">
+                        <button type="button" class="btn  dropdown-toggle" data-bs-toggle="dropdown">
+                          USD
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="#">Link 1</a></li>
+                          <li><a class="dropdown-item" href="#">Link 2</a></li>
+                          <li><a class="dropdown-item" href="#">Link 3</a></li>
+                        </ul>
+                      </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="midale-var">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-3">
+                    <img src="https://themes-warehouse.myshopify.com/cdn/shop/files/logo.png?v=1637387690" alt="">
+                </div>
+                <div class="col-md-6 border">
+                    <label for="product"></label>
+                    <select style="border: none; font-size: 12px; width: 150px;" name="product" id="product" placeholder="All Collection">
+                        <option value="All Collection">All Collection</option>
+                        <option value="Electronic">Electronic</option>
+                        <option value="fashion">fashion</option>
+                        <option value="laptop">laptop</option>
+                    </select>
+                    <label for="search"></label>
+                    <input style="width: 220px; border: none;  border-left: 0.1px rgb(155, 154, 154) solid;" type="search" id="search" name="search" class="border-left mt-1 pe-0" placeholder="Search our produt">
+                    <button type="button" class="btn btn-primary btn-special ">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        search</button>
+                </div>
+                <div class="col-md-3">
+                    <ul class="nav">
+                        <li class="nav-item"><a class="nav-link" href="#">
+                            <i class="fa-regular fa-heart"></i>
+                        </a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">
+                            <i class="fa-solid fa-code-compare">  </i>
+                            <span class="badge bg-primary rounded-pill">0</span>
+                        </a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">
+                            <i class="fa-regular fa-user"></i>
+                        </a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">
+                            <i class="fa-solid fa-cart-shopping  blue"> </i>
+                            <span class="badge bg-primary rounded-pill">0</span>
+                        </a></li>
+                    </ul>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="bar">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <ul class="nav">
+                        <li class="nav-item">
+                          <a class="nav-link text-dark p-2" href="#"><span>Link</span></a>
+                          <div class="overlay"></div>
+                          <ul class="d">
+                            <li class="nav-item">
+                              <a class="nav-link text-dark" href="#">Link</a>
+                            </li>
+                            <li class="nav-item">
+                              <a class="nav-link text-dark" href="#">Link</a>
+                            </li>
+                            <li class="nav-item">
+                              <a class="nav-link text-dark" href="#">Link</a>
+                            </li>
+                            <li class="nav-item">
+                              <a class="nav-link text-dark" href="#">Disabled</a>
+                            </li>
+                          </ul>
+                        </li>
+                        <li class="nav-item">
+                          <a class="nav-link text-dark" href="#">Link</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="nav-link text-dark" href="#">Link</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="nav-link text-dark" href="#">link</a>
+                        </li>
+                      </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer-nav">
+        <div class="container-fluid">
+            <div class="row text-end p">
+                <h5>Weekend Sales</h5>
+            </div>
+        </div>
+    </div>
+    
+
+    <script src="bootstrap-5.3.5-dist/js/bootstrap.bundle.js"></script>    
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+ <style>
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+    }
+
+    .accordian-container {
+        width: 80%;
+        margin: 50px auto;
+    }
+    .accordian {
+        background-color: #fff;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        margin-bottom: 10px;
+
+    }
+    .accordian-header {
+        display: flex;
+        justify-content: space-between;
+        padding: 15px;
+        background-color: #f0e2e2;
+        cursor: pointer;
+        font-size: 18px;
+        font-weight: bold;
+    }
+    .accordian-header:hover {
+        background-color: #cac8c8;
+    }
+    .accordian-content {
+        display: none;
+        padding: 15px;
+        background-color: #ece4e4b2;
+    }
+    .toggle-icon {
+        transition: transform 0.3s ease;
+    }
+    .rotate {
+        transform: rotate(180deg);
+
+    }
+
+    .accordian.open .accordian-content {
+        display: block;
+    }
+    .accordian.open .toggle-icon {
+        transform: rotate(180deg);
+    }
+ </style>
+<body>
+    <div class="accordian-container">
+        <div class="accordian">
+            <div class="accordian-header">
+                <span>what is javascript</span>
+                <span class="toggle-icon">
+                    <i class="fas fa-chevron-down"></i>
+                </span>
+            </div>
+            <div class="accordian-content">
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Exercitationem quaerat saepe harum. Quisquam possimus sit labore doloremque modi ex ea qui dignissimos, reprehenderit repellendus ullam architecto, suscipit illum quasi provident?</p>
+            </div>
+        </div>
+        <div class="accordian">
+            <div class="accordian-header">
+                <span>what is javascript</span>
+                <span class="toggle-icon">
+                    <i class="fas fa-chevron-down"></i>
+                </span>
+            </div>
+            <div class="accordian-content">
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Exercitationem quaerat saepe harum. Quisquam possimus sit labore doloremque modi ex ea qui dignissimos, reprehenderit repellendus ullam architecto, suscipit illum quasi provident?</p>
+            </div>
+        </div>
+        <div class="accordian">
+            <div class="accordian-header">
+                <span>what is javascript</span>
+                <span class="toggle-icon">
+                    <i class="fas fa-chevron-down"></i>
+                </span>
+            </div>
+            <div class="accordian-content">
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Exercitationem quaerat saepe harum. Quisquam possimus sit labore doloremque modi ex ea qui dignissimos, reprehenderit repellendus ullam architecto, suscipit illum quasi provident?</p>
+            </div>
+        </div>
+        <div class="accordian">
+            <div class="accordian-header">
+                <span>what is javascript</span>
+                <span class="toggle-icon">
+                    <i class="fas fa-chevron-down"></i>
+                </span>
+            </div>
+            <div class="accordian-content">
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Exercitationem quaerat saepe harum. Quisquam possimus sit labore doloremque modi ex ea qui dignissimos, reprehenderit repellendus ullam architecto, suscipit illum quasi provident?</p>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    <script>
+        const accordian = document.querySelectorAll('.accordian');
+
+        accordian.forEach(accordian => {
+            const header = accordian.querySelector('.accordian-header' );
+
+            header.addEventListener('click', () => {
+                accordian.classList.toggle('open');
+            });
+        });
+    </script>
+</body>
+</html>

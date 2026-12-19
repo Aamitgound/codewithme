@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        
+        body{
+            background-color: #fff;
+        }
+        .card{
+            display: flex;
+            padding-right: 15px;
+           
+        }
+        .card .card-head{
+            height:780px;
+            margin-left: 20px;
+            background-color:#aaa;
+            box-shadow: 15px 20px 20px #000;
+        }
+        
+        .card .card-img{
+            width:100%;
+            height: 300px;
+            overflow: hidden;
+            position: relative;
+        
+        }
+        .card .card-img img{
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            transition: all 0.5s; 
+        }
+        .card .card-body{
+            padding: 0 15px;
+            overflow: hidden;
+        }
+        .card .card-body h1{
+            text-align: center;
+            font-size: 40px;
+            color: rgb(17, 90, 17);
+        }
+        .card .card-body p{
+            font-size: 20px;
+            color: rgb(10, 121, 69);
+        }
+        .card .card-body .btn{
+            display: inline-block;
+            text-decoration: none;
+            padding: 30px 60px ;
+            background-color:#000;
+            border-radius: 20px;
+            color: #fff;
+            font-size: 20px;
+            transition: all 0.5s;
+            overflow: hidden;
+            position: relative;
+        }
+        .card .card-body .btn:hover{
+            background-color: #292828;
+            transform: scale(1.2);
+        }
+        .card .card-img:hover img{
+            transform: scale(1.9);
+        }
+        .card-head .card-img i{
+            position: absolute;
+            top: -100px;
+            right: 25px;
+            color: #00ff;
+            transition: all 1s;
+            font-size: 20px;
+        }
+        .card-img:hover i{
+            top: 15px;
+            z-index: 21;
+        }
+         .card-head .card-img .card-shade{
+            position: absolute;
+            left: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            opacity:0;
+            background-color: #0e0000;
+            transition: all 1s;
+        }
+        .card-img .card-shade:hover{
+            opacity:0.9;
+            z-index: 20;
+       }
+       a .overlay{
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 100%;
+        height: 100%;
+        background-color:#780e4c;
+        transition: all 1s;
+        z-index: 10;
+       }
+       a:hover .overlay{
+        top: 0;
+       }
+       a span{
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 15;
+       }
+       .card-img .dont{
+            position: absolute;
+            /* top: 100%; */
+            left: 0;
+            /* height: 300px; */
+            justify-content: center;
+            align-items: center;
+            color: #f71111;
+            z-index:20;
+            width: 50%;
+            padding:100%;   
+            background-color: #0e0000;
+            transition: all 1s;   
+            opacity: 0;              
+       }
+        .card-img:hover .dont{
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            opacity: 0.9;
+       }
+       .card-img .dont h1{
+        font-size:35px;
+        padding: 0;
+       }
+       .card-img .dont h1 span{
+        font-size:25px;
+       
+       }
+
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="card-head">
+            <div class="card-img">
+                <div class="card-shade"></div>
+                <img src="https://images.pexels.com/photos/3680219/pexels-photo-3680219.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt="">
+                <i class="fas fa-image"></i>
+                <div class="dont">
+                    <h1>Don't Fill<span> the Form</span></h1>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Temporibus, delectus.</p>
+                    <a href="#">Don't click</a>
+                </div>
+        </div>
+        <div class="card-body">
+            <h1>The Nature</h1>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto cum error eius voluptatibus alias sequi blanditiis itaque numquam, consequatur ut non esse nulla rerum tempore ea, sapiente id! Incidunt id error consequatur, placeat maxime est consectetur blanditiis quas, esse numquam eveniet ullam et doloribus accusantium repudiandae sunt sed aperiam quaerat!
+            </p>
+            <a href="#" class="btn">
+                <span>Read More</span>
+                <div class="overlay"></div>
+            </a>
+        </div>
+    </div>
+    <br><br>
+    <div class="card-head">
+         <div class="card-img">
+            <div class="card-shade"></div>
+            <img src="https://media.istockphoto.com/id/1550071750/photo/green-tea-tree-leaves-camellia-sinensis-in-organic-farm-sunlight-fresh-young-tender-bud.jpg?s=612x612&w=0&k=20&c=RC_xD5DY5qPH_hpqeOY1g1pM6bJgGJSssWYjVIvvoLw=" alt="">
+            <i class="fas fa-image"></i>
+            <div class="dont">
+                <h1>Don't Fill the Form</h1>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Temporibus, delectus.</p>
+            </div>
+        </div>
+        <div class="card-body">
+            <h1>The Nature</h1>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto cum error eius voluptatibus alias sequi blanditiis itaque numquam, consequatur ut non esse nulla rerum tempore ea, sapiente id! Incidunt id error consequatur, placeat maxime est consectetur blanditiis quas, esse numquam eveniet ullam et doloribus accusantium repudiandae sunt sed aperiam quaerat!
+            </p>
+            <a href="#" class="btn">
+                <span>
+                    Read More
+                </span>
+                <div class="overlay"></div>    
+            </a>
+        </div>
+    </div>
+    <br><br>
+    <div class="card-head">
+        <div class="card-img">
+            <div class="card-shade"></div>
+            <img src="https://media.istockphoto.com/id/472598792/photo/new-life.jpg?s=612x612&w=0&k=20&c=lT_Xjs3KXzANAT6aK1vF-UjM6s-DPJaDDcvuxIwMJkI=" alt="">
+            <i class="fas fa-image"></i>
+            <div class="dont">
+                <h1>Don't Fill the Form</h1>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Temporibus, delectus.</p>
+            </div>
+        </div>
+        <div class="card-body">
+            <h1>The Nature</h1>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto cum error eius voluptatibus alias sequi blanditiis itaque numquam, consequatur ut non esse nulla rerum tempore ea, sapiente id! Incidunt id error consequatur, placeat maxime est consectetur blanditiis quas, esse numquam eveniet ullam et doloribus accusantium repudiandae sunt sed aperiam quaerat!
+            </p>
+            <a href="#" class="btn">
+                <span>
+                    Read More
+                </span>
+                <div class="overlay"></div>
+            </a>
+        </div>
+    </div>
+    <br><br>
+    <div class="card-head">
+        <div class="card-img">
+            <div class="card-shade"></div>
+            <img src="https://t4.ftcdn.net/jpg/07/41/71/93/360_F_741719394_C9BP3YbiXSJ7WspSDLtKdYxZKKWlf0Jz.jpg" alt="">
+            <i class="fas fa-image"></i>
+            <div class="dont">
+                <h1>Don't Fill the Form</h1>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Temporibus, delectus.</p>
+            </div>
+        </div>
+        <div class="card-body">
+            <h1>The Nature</h1>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto cum error eius voluptatibus alias sequi blanditiis itaque numquam, consequatur ut non esse nulla rerum tempore ea, sapiente id! Incidunt id error consequatur, placeat maxime est consectetur blanditiis quas, esse numquam eveniet ullam et doloribus accusantium repudiandae sunt sed aperiam quaerat!
+            </p>
+            <a href="#" class="btn">
+                <span>
+                    Read More
+                </span>
+                <div class="overlay"></div>
+            </a>
+        </div>
+    </div>
+</div>
+    
+</body>
+</html>

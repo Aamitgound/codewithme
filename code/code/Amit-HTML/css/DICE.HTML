@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            /* display: flex; */
+            background-color: #aaa;
+        }
+        .flex1 {
+            display: flex;
+            gap: 100px;
+            margin-top: 40px;
+        }
+        .flex2 {
+            margin-top: 80px;
+            display: flex;
+            gap: 50px;
+        }
+        .dice{
+            width: 400px;
+            height: 400px;
+            background-color: #f00;
+            border-radius: 10px;
+            position: relative;
+        }
+        .ball {
+            width: 100px;
+            height: 100px;
+            background-color: #000;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        .dice1{
+            width: 400px;
+            height: 400px;
+            background-color: #f00;
+            border-radius: 10px;
+            position: relative;
+            
+        }
+        .ball1 {
+            width: 100px;
+            height: 100px;
+            background-color: #000;
+            border-radius: 50%;
+            position: absolute;
+            top: 65%;
+            left: 50%;
+            transform: translate(-65%, -50%);
+           
+        }
+        .ball2 {
+            width: 100px;
+            height: 100px;
+            background-color: #000;
+            border-radius: 50%;
+            position: absolute;
+            top: 90px;
+            left: 135px;
+            
+            
+        }
+            
+        .dice2{
+            width: 400px;
+            height: 400px;
+            background-color: #f00;
+            border-radius: 10px;
+            position: relative;
+            
+            
+
+            
+        }
+        .ball3 {
+            width: 100px;
+            height: 100px;
+            background-color: #000;
+            border-radius: 50%;
+            position: absolute;
+            top: 30px;
+            left: 30px;
+            
+           
+        }
+        .ball4 {
+            width: 100px;
+            height: 100px;
+            background-color: #000;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            
+        }
+        .ball5 {
+            width: 100px;
+            height: 100px;
+            background-color: #000;
+            border-radius: 50%;
+            position: absolute;
+            bottom: 30px;
+            right: 30px;
+            
+        }
+        .dice3{
+            width: 400px;
+            height: 400px;
+            background-color: #f00;
+            border-radius: 10px;
+            position: relative;
+        }
+        .ball6 {
+            width: 100px;
+            height: 100px;
+            background-color: #000;
+            border-radius: 50%;
+            position: absolute;
+            left: 30px;
+            top: 30px;
+            
+           
+        }
+        .ball7{
+            width: 100px;
+            height: 100px;
+            background-color: #000;
+            border-radius: 50%;
+            position: absolute;
+            right: 30px;
+            top: 30px;
+            
+        }
+        
+        .ball8 {
+            width: 100px;
+            height: 100px;
+            background-color: #000;
+            border-radius: 50%;
+            position: absolute;
+            right: 30px;
+            bottom: 30px;
+            
+           
+        }
+        .ball9 {
+            width: 100px;
+            height: 100px;
+            background-color: #000;
+            border-radius: 50%;
+            position: absolute;
+            left: 30px;
+            bottom: 30px;
+            
+            
+        }
+        .dice4{
+            width: 400px;
+            height: 400px;
+            background-color: #f00;
+            border-radius: 10px;
+            position: relative;
+            
+            
+        }
+        .ball10 {
+            width: 100px;
+            height: 100px;
+            background-color: #000;
+            border-radius: 50%;
+            position: absolute;
+            left: 30px;
+            top: 30px;
+            
+           
+        }
+        .ball11 {
+            width: 100px;
+            height: 100px;
+            background-color: #000;
+            border-radius: 50%;
+            position: absolute;
+            right: 30px;
+            bottom: 30px;
+            
+            
+        }
+        .ball12 {
+            width: 100px;
+            height: 100px;
+            background-color: #000;
+            border-radius: 50%;
+            position: absolute;
+            left: 30px;
+            bottom: 30px;
+            
+           
+        }
+        .ball13 {
+            width: 100px;
+            height: 100px;
+            background-color: #000;
+            border-radius: 50%;
+            position: absolute;
+            right: 30px;
+            top: 30px;
+            
+            
+        }
+        .ball14 {
+            width: 100px;
+            height: 100px;
+            background-color: #000;
+            border-radius: 50%;
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            
+            
+        }
+        .dice5{
+            width: 400px;
+            height: 400px;
+            background-color: #f00;
+            border-radius: 10px;
+            position: relative;
+        }
+        .ball15 {
+            width: 100px;
+            height: 100px;
+            background-color: #000;
+            border-radius: 50%;
+            position: absolute;
+            top: 30px;
+            left: 30px;
+           
+        }
+        .ball16 {
+            width: 100px;
+            height: 100px;
+            background-color: #000;
+            border-radius: 50%;
+            position: absolute;
+            top: 150px;
+            left: 30px;
+            
+            
+        }
+        .ball17 {
+            width: 100px;
+            height: 100px;
+            background-color: #000;
+            border-radius: 50%;
+            position: absolute;
+            bottom: 30px;
+            left: 30px;
+           
+        }
+        .ball18 {
+            width: 100px;
+            height: 100px;
+            background-color: #000;
+            border-radius: 50%;
+            position: absolute;
+            right: 30px;
+            top: 30px;
+            
+        }
+        .ball19 {
+            width: 100px;
+            height: 100px;
+            background-color: #000;
+            border-radius: 50%;
+            position: absolute;
+           right: 30px;
+           bottom: 30px;
+        }
+        .ball20 {
+            width: 100px;
+            height: 100px;
+            background-color: #000;
+            border-radius: 50%;
+            position: absolute;
+            right: 30px;
+            top: 150px;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="flex1">
+    <div class="dice">
+        <div class="ball"></div>
+    </div>
+    <div class="dice1">
+        <div class="ball1"></div>
+        <div class="ball2"></div>
+    </div>
+    
+    <div class="dice2">
+        <div class="ball3"></div>
+        <div class="ball4"></div>
+        <div class="ball5"></div>
+    </div>
+</div>
+    <div class="flex2">
+
+        <div class="dice3">
+            <div class="ball6"></div>
+            <div class="ball7"></div>
+            <div class="ball8"></div>
+            <div class="ball9"></div>
+        </div>
+    <br>
+    <div class="dice4">
+        <div class="ball10"></div>
+        <div class="ball11"></div>
+        <div class="ball12"></div>
+        <div class="ball13"></div>
+        <div class="ball14"></div>
+    </div>
+    <br>
+    <div class="dice5">
+        <div class="ball15"></div>
+        <div class="ball16"></div>
+        <div class="ball17"></div>
+        <div class="ball18"></div>
+        <div class="ball19"></div>
+        <div class="ball20"></div>
+    </div>
+</div>
+</body>
+</html>

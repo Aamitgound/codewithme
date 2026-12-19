@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="bootstrap-5.3.5-dist/css/bootstrap.css">
+</head>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Courier New', Courier, monospace;
+        background-color: #fff;
+    }
+    nav.small-view-nav{
+        padding: 0 10px;
+    }
+    nav.small-view-nav div {     
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+    nav.small-view-nav div button {
+        display: inline-block;
+        width: 45px;
+        height: 30px;
+        border: none;
+    }
+    @media (min-width:800px) {
+        nav.large-view-nav {
+            display: flex !important;
+            align-items: center;
+            justify-content: space-between;
+        }
+        nav.large-view-nav a .img {
+            
+            flex-shrink: 0;
+        }
+        nav.large-view-nav .img img {
+            width: 0px;
+        }
+        nav.large-view-nav ul.navbar {
+            display: flex;
+            padding: 0;
+            margin: 0;
+            flex-direction: row;
+            list-style: none;
+        }
+        nav.small-view-nav {
+            display: none;
+        }
+        nav li a{
+            text-decoration: none;
+            font-size: 15px;
+            color: #d6d4d4;
+            letter-spacing: 1.6px;
+            transform: 0.9s;
+        }
+        nav li button {
+            background-color: transparent;
+            color:#fff ;
+            border: none;
+            outline: none;
+            font-size: 20px;
+            padding: 0 30px;
+        }
+    }
+    nav.large-view-nav {
+        display: none;
+    }
+    nav {
+        background-color: #000;
+
+    }
+    a {
+        display: block;
+        padding: 10px 20px ;
+        text-decoration: none;
+    }
+    .slide-nav {
+        position: fixed;
+        left: 100%;
+        top: 0;
+        background-color: #aaa;
+        color: #000;
+        width: 100vw;
+        transition: 1s;
+        height: 100vw;
+    }
+    .slide-nav button.cross {
+        position: absolute;
+        padding: 20px 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #000;
+        color: #fff;
+        left: 0;
+        top: 0;
+
+    }
+    .slide-nav ul {
+        display: flex;
+        width: 100%;
+        padding: 0 30px;
+        flex-direction: column;
+    }
+    .slide-nav ul li {
+        display: flex;
+        padding: 15px 10px;
+        width: 100%;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .slide-nav ul li button {
+        padding: 5px 10px;
+        background-color: #000;
+        color: #fff;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .banner {
+        background-image: url(https://cdn.pixabay.com/photo/2015/10/01/21/57/wallpaper-967837_1280.jpg);
+        width: 100%;
+        height: 900px;
+        background-repeat: no-repeat;
+        object-fit: cover;
+    }
+    
+    
+   
+</style>
+<body>
+    <!-- large device -->
+    <nav class="large-view-nav">
+        <div class="img">
+            <a href="#">
+                <img src="" alt="">
+            </a>
+        </div>
+        <ul class="navbar">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Pages</a></li>
+            <li><a href="#">Facilities</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">News</a></li>
+            <li><a href="#">contect</a></li>
+            <li>
+                <button>
+                    <i class="fas fa-shopping-cart"></i>
+                </button>
+            </li>
+            <li>
+                <button>
+                    <i class="fas fa-search"></i>
+                </button>
+            </li>
+            <li>
+                <button id="menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </li>
+        </ul>
+        <div class="slide-nav">
+            <button class="cross">
+                <i class="fas fa-xmark"></i>
+            </button>
+            <ul>
+                <li>
+                    Home
+                    <i class="fas fa-chevron-down"></i>
+                </li>
+                <li>
+                    Pages
+                    <i class="fas fa-chevron-down"></i>
+                </li>
+                <li>
+                    Booking
+                    <i class="fas fa-chevron-down"></i>
+                </li>
+                <li>
+                    Shop
+                    <i class="fas fa-chevron-down"></i>
+                </li>
+                <li>
+                    News
+                    <i class="fas fa-chevron-down"></i>
+                </li>
+                <li>
+                    Contect Us
+                    <i class="fas fa-chevron-down"></i>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <!-- small Device  -->
+    <nav class="small-view-nav">
+        <div>
+            <a href="#">
+                <img src="" alt="">
+            </a>
+            <button id="menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <div class="slide-nav">
+            <button class="cross">
+                <i class="fas fa-xmark"></i>
+            </button>
+            <ul>
+                <li>
+                    Home
+                    <i class="fas fa-chevron-down"></i>
+                </li>
+                <li>
+                    Pages
+                    <i class="fas fa-chevron-down"></i>
+                </li>
+                <li>
+                    Booking
+                    <i class="fas fa-chevron-down"></i>
+                </li>
+                <li>
+                    Shop
+                    <i class="fas fa-chevron-down"></i>
+                </li>
+                <li>
+                    News
+                    <i class="fas fa-chevron-down"></i>
+                </li>
+                <li>
+                    Contect Us
+                    <i class="fas fa-chevron-down"></i>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <div class="banner">
+        <div class="conainer">
+            <div class="row">
+                <!-- <iframe src="video/videoplayback.mp4" frameborder="0"></iframe>         x -->
+            </div>
+            <div class="row"></div>
+        </div>
+    </div>
+    <script>
+        document.querySelector("#menu").addEventListener("click", function(){
+            document.querySelector(".slide-nav").style.left = "0";
+        });
+        document.querySelector(".cross").addEventListener("click", function(){
+            document.querySelector(".slide-nav").style.left = "100%";
+        });
+
+
+        
+    </script>
+</body>
+</html>

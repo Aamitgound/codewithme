@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Idrishi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        :root{
+        --primary:hsl(203, 66%, 73%);
+        --secondry: #000;
+        --white: #fdfdfd;
+        --gray: #aaa;
+        --font-size: 10px;
+    }
+    body{ margin: 0;
+        font-size: 1.6rem;
+    }
+    *{
+        box-sizing: border-box;
+    }
+    .sidebar{
+        background-color: var(--secondry);
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 350px;
+        height: 100vh;
+        z-index: 10;
+    }
+    .sidebar a{
+        text-decoration: none;
+        color: var(--white);
+        text-transform: capitalize;
+    }
+    .sidebar .logo{
+        font-size: 4.2rem;
+        font-weight: bold;
+        text-align: center;
+        display: block;
+        padding: 20px 0;
+    }
+    .sidebar .logo span{
+        color: var(--primary)
+    }
+    .sidebar .side {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    .sidebar .side li a{
+        text-decoration: none;
+        font-size: 1.8rem;
+        display: block;
+        display: flex;
+        padding: 17px 20px;
+        justify-content: flex-start;
+        align-items: center;
+        color: var(--white);
+        font-weight: bold;
+        border-bottom: 1px solid #aaa;
+        width: 100%;
+
+    }
+    .sidebar .side li a:hover{
+        background-color: var(--gray) ;
+        color: var(--white);
+    }
+    .sidebar .side li a i{
+        font-size: 1.4rem;
+        width: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: var(--primary);
+    }
+   
+     .dropdown {
+            position: relative;
+        }
+         .dropdown .dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 0;
+            left: 100%;
+            list-style: none;
+            text-decoration: none;
+            background-color: #000;
+            text-transform: capitalize;
+            text-align: center;
+            width: 100%;
+            z-index: 1;
+            animation: mover 1s;
+        }
+       
+        .dropdown:hover .dropdown-menu{
+            display: block;
+        }
+         .dropdown-2 {
+            position: relative;
+        }
+         .dropdown-2 .dropdown-menu-2 {
+            display: none;
+            position: absolute;
+            top: 50;
+            left: 100%;
+            list-style: none;
+            text-decoration: none;
+            background-color: #000;
+            text-transform: capitalize;
+            text-align: center;
+            width: 100%;
+            animation:mover 2s ;
+            
+        }
+       
+        .dropdown-2:hover .dropdown-menu-2{
+            display: block;
+        }
+        .toggle {
+            color: #000;
+            margin-left: auto;
+            transition: all 1s;
+        }
+        .dropdown:hover .toggle {
+            transform: rotate(-90deg);
+        }
+        @keyframes mover {
+            from {
+                left: 200%;
+                transform: rotate(180deg);
+                opacity: 0;
+                background-color: #f50d0d;
+                
+
+            }
+            to {
+                left: 100%;
+                transform: rotate(0deg);
+                opacity: 100%;
+            }
+        }
+        
+    
+    </style>
+    </head>
+<body>
+    <nav class="sidebar">
+        <a href="#" class="logo">
+            I.T.E.L <SPan>institute</SPan>
+        </a>
+        <ul class="side">
+            <li>
+                <a href="#">
+                    <i class="fas fa-gauge"></i>
+                    home 
+                    <i class="fas fa-chevron-down toggle"></i>          
+                </a>
+                <ul class="dropdown"></ul>
+            </li>
+            <li>
+            <a href="#">
+                <i class="fas fa-info"></i>
+                About us
+                <i class="fas fa-chevron-down toggle"></i> 
+            </a>
+            
+        </li>
+            <li class="dropdown">
+                <a href="#">
+                    <i class="fas fa-bars-staggered"></i>
+                    courses
+                    <i class="fas fa-chevron-down toggle"></i>
+                </a>
+                <ul class="dropdown-menu">
+                    <li><a href="#"> photose</a></li>
+                    <li><a href="#">voice</a></li>
+                    <li><a href="#">habbits</a></li>
+                    <li class="dropdown-2">
+                        <a href="#">
+                            songs
+                            <i class="fas fa-chevron-down toggle"></i>
+                        </a>
+                        <ul class="dropdown-menu-2">
+                            <li><a href="#">Arjit Singh</a></li>
+                            <li><a href="#">Arjit Singh</a></li>
+                            <li><a href="#">Arjit Singh</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+                <li>
+                <a href="#">
+                    <i class="fas fa-person-chalkboard"></i>
+                    faculites
+                    <i class="fas fa-chevron-down toggle"></i>
+                </a>
+
+            </li>
+                <li>
+                <a href="#">
+                    <i class="fas fa-computer"></i>
+                    Our servier
+                    <i class="fas fa-chevron-down toggle"></i>
+                </a>
+
+             </a>
+            </li>
+           <li>
+             <a href="#">
+                <i class="fas fa-blog"></i>
+                blog
+                <i class="fas fa-chevron-down toggle"></i>
+             </a>
+            </li>
+          <li>
+              <a href="#">
+                <i class="fas fa-envelopes-bulk"></i>
+                offer
+                <i class="fas fa-chevron-down toggle"></i>
+              </a>
+            </li>
+              <li>
+                <a href="#">
+                    <i class="fas fa-phone-volume"></i>
+                    contact us
+                    <i class="fas fa-chevron-down toggle"></i>
+
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+   
+</body>
+</html>
